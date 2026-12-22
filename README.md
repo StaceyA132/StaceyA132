@@ -32,25 +32,20 @@ I build full-stack applications and I'm growing toward AI engineering: designing
 
 ## 📌 Featured Projects
 
+### [Transit Fare API](https://github.com/StaceyA132/transit-fare-api)
+A fare and ticket sales system for a transit network. It sells rides and passes with student and reduced fares, issues and reloads fare cards, and handles refunds. All the fare rules live in Oracle PL/SQL, with triggers that log every sale, behind a Flask REST API and a plain JavaScript ticket machine page. It runs in Docker, deploys to AWS EC2, and has 71 tests running in GitHub Actions CI.
+
+**Languages & tools:** Python, Flask, Oracle SQL & PL/SQL, JavaScript, Docker, Bash, PowerShell, AWS EC2, pytest, GitHub Actions
+
 ### [Shelf Life](https://github.com/StaceyA132/shelf-life-book-recommender)
 An AI book recommender: describe the book you're in the mood for and it searches 10,000 Goodreads books by meaning, not keywords. It uses sentence-transformer embeddings and cosine similarity, the same similarity search behind semantic search and RAG, and adds "more like this" picks, a book blender and a 2D map of the whole collection. Runs free on a laptop with an open-source model.
 
 **Languages & tools:** Python, sentence-transformers, NumPy, scikit-learn, pandas, Plotly, Streamlit
 
-### [GamePulse](https://github.com/StaceyA132/Game-Pulse)
-A React app that follows live sports games across 8 sports and 15 leagues and turns key moments into push notifications and social media posts. It pulls live data from ESPN's public API and includes a replay mode for finished games.
+### [LungLens](https://github.com/StaceyA132/lunglens-xray-ai)
+An educational image classifier that labels a chest X-ray as normal or pneumonia and shows a Grad-CAM heatmap of where the model looked. It covers the full journey of an AI feature: transfer learning on a pretrained ResNet-18, handling class imbalance, choosing the decision threshold on validation data, reporting sensitivity and specificity, and a Gradio web app. *Not a medical device.*
 
-**Languages & tools:** JavaScript, React, Vite, HTML, CSS
-
-### [Community Health Resource Finder](https://github.com/StaceyA132/community-health-resource-finder)
-An AI-powered tool that helps people find local health resources by describing what they need in plain language. An OpenAI-based parser turns each request into a structured search, and safety guardrails keep responses appropriate.
-
-**Languages & tools:** JavaScript, Swift, React, Next.js, SwiftUI, OpenAI API, Supabase
-
-### [EmployeeHub](https://github.com/StaceyA132/EmployeeHub)
-A full-stack employee management app with a Spring Boot REST API, React frontend, and PostgreSQL database, containerized with Docker. I added an automated Pytest test suite that helped me find and fix real bugs in the API.
-
-**Languages & tools:** Java, Python, JavaScript, SQL, Spring Boot, React, PostgreSQL, Docker, Pytest
+**Languages & tools:** Python, PyTorch, torchvision, Grad-CAM, scikit-learn, Plotly, Gradio, Google Colab, Hugging Face
 
 ## 💡 Problems that interest me
 
