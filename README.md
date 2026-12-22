@@ -42,10 +42,10 @@ An AI book recommender: describe the book you're in the mood for and it searches
 
 **Languages & tools:** Python, sentence-transformers, NumPy, scikit-learn, pandas, Plotly, Streamlit
 
-### [LungLens](https://github.com/StaceyA132/lunglens-xray-ai)
-An educational image classifier that labels a chest X-ray as normal or pneumonia and shows a Grad-CAM heatmap of where the model looked. It covers the full journey of an AI feature: transfer learning on a pretrained ResNet-18, handling class imbalance, choosing the decision threshold on validation data, reporting sensitivity and specificity, and a Gradio web app. *Not a medical device.*
+### [Sobre](https://github.com/StaceyA132/sobre-letter-explainer)
+An iPhone app that explains confusing bills, medical letters and government letters in plain words, in the language you read best. Scan a letter and it says who sent it, what it says and what to do next, and it can translate the explanation or read it out loud. The AI runs on the phone with Apple Intelligence, so letters stay private. Swift code checks the AI's work: every date, amount and phone number must appear in the original letter, or the app hides it.
 
-**Languages & tools:** Python, PyTorch, torchvision, Grad-CAM, scikit-learn, Plotly, Gradio, Google Colab, Hugging Face
+**Languages & tools:** Swift, SwiftUI, Apple Foundation Models, Vision, VisionKit, Natural Language, Translation, AVFoundation, SwiftData, Swift Testing
 
 ## 💡 Problems that interest me
 
