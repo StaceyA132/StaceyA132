@@ -1,8 +1,8 @@
 # Hi, I'm Stacey Annan 👋
 
-**Aspiring AI Engineer · M.S. Computer Science & AI student at Boston University**
+**Developer · M.S. Computer Science & AI student at Boston University**
 
-I build full-stack applications and I'm growing toward AI engineering: designing systems that use large language models safely and reliably, and backing them with solid, tested software.
+I'm a developer based in New York. I love building things end to end, from web and iOS apps to AI tools. I'm currently looking for full-time developer roles.
 
 🌐 **[Portfolio](https://staceya132.github.io)** · 📄 [Resume](./Stacey_Annan_Resume_with_BU.pdf) · 💼 [LinkedIn](https://www.linkedin.com/in/stacey-annan) · 📂 [Featured projects](#-featured-projects)
 
@@ -10,9 +10,9 @@ I build full-stack applications and I'm growing toward AI engineering: designing
 
 ## 🎓 Background
 
-- **M.S. in Computer Science & Artificial Intelligence**, Boston University , expected May 2028
+- **M.S. in Computer Science & Artificial Intelligence**, Boston University, expected May 2028
 - **B.S. in Computer Science**, Lehman College (CUNY), January 2025
-- **Fulfillment Expert at Target** in New York (2022–present), where I've learned how real operations depend on fast, accurate systems
+- **Certifications:** IBM Introduction to Software Engineering, CodePath iOS Development
 
 ## 🔭 What I'm focused on now
 
@@ -24,11 +24,11 @@ I build full-stack applications and I'm growing toward AI engineering: designing
 
 | Area | Tools |
 |---|---|
-| Languages | Java, Python, JavaScript, Swift, SQL |
-| Frontend | React, Next.js, SwiftUI |
-| Backend & Data | Spring Boot, PostgreSQL, Supabase |
-| AI | OpenAI API |
-| Testing & DevOps | Pytest, Docker, Git/GitHub |
+| Languages | Python, TypeScript, Java, Swift, JavaScript, SQL, PL/SQL, C++, HTML/CSS, Bash |
+| Frameworks | React, Spring Boot, SwiftUI, Next.js, Flask, UIKit, REST APIs |
+| AI | Embeddings, semantic search, on-device AI, OpenAI API, AI fact-checking, safety guardrails |
+| Data & DevOps | PostgreSQL, Docker, AWS EC2, Oracle, Supabase, Git, GitHub Actions |
+| Testing | pytest, JUnit, Swift Testing, Mockito, Testcontainers, CI |
 
 ## 📌 Featured Projects
 
@@ -47,6 +47,10 @@ An iPhone app that explains confusing bills, medical letters and government lett
 
 **Languages & tools:** Swift, SwiftUI, Apple Foundation Models, Vision, VisionKit, Natural Language, Translation, AVFoundation, SwiftData, Swift Testing
 
+## 🗂️ More projects
+
+See everything I've built, grouped into **AI**, **Web apps**, **Systems & testing** and **iOS**, on my [portfolio](https://staceya132.github.io).
+
 ## 💡 Problems that interest me
 
 - Making AI tools **trustworthy**: validating model output, handling failure cases, and protecting users
@@ -56,7 +60,7 @@ An iPhone app that explains confusing bills, medical letters and government lett
 ## 🎯 Current goals
 
 - ✅ Build and publish a second AI project: done with [Shelf Life](https://github.com/StaceyA132/shelf-life-book-recommender)
-- Land a 2027 summer internship in AI or cloud platform engineering
+- Land a full-time developer role
 - Add each major project from my graduate program here, with clear documentation
 
 ---
