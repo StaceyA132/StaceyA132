@@ -14,11 +14,9 @@ I'm a developer based in New York. I love building things end to end, from web a
 - **B.S. in Computer Science**, Lehman College (CUNY), January 2025
 - **Certifications:** IBM Introduction to Software Engineering, CodePath iOS Development
 
-## 🔭 What I'm focused on now
+## 🔭 Focused on
 
-- **Applied AI / LLM engineering:** prompt design, structured output parsing, and guardrails that keep AI features safe for real users
-- **Software quality:** automated testing, catching edge-case bugs, and writing code that behaves predictably
-- **Cloud & DevOps fundamentals:** containerization with Docker and learning AWS and infrastructure-as-code
+iOS apps with on-device AI, AI features with real safety checks, and well-tested backends.
 
 ## 🛠️ Technologies
 
@@ -32,36 +30,53 @@ I'm a developer based in New York. I love building things end to end, from web a
 
 ## 📌 Featured Projects
 
-### [Sobre](https://github.com/StaceyA132/sobre-letter-explainer)
-An iPhone app that explains confusing bills, medical letters and government letters in plain words, in the language you read best. Scan a letter and it says who sent it, what it says and what to do next, and it can translate the explanation or read it out loud. The AI runs on the phone with Apple Intelligence, so letters stay private. Swift code checks the AI's work: every date, amount and phone number must appear in the original letter, or the app hides it.
+<table><tr>
+<td width="170" valign="top"><a href="https://github.com/StaceyA132/sobre-letter-explainer"><img src="https://raw.githubusercontent.com/StaceyA132/sobre-letter-explainer/main/docs/screenshots/explained.png" width="170" alt="Sobre screenshot"></a></td>
+<td valign="top">
 
-**Languages & tools:** Swift, SwiftUI, Apple Foundation Models, Vision, VisionKit, Natural Language, Translation, AVFoundation, SwiftData, Swift Testing
+### [Sobre](https://github.com/StaceyA132/sobre-letter-explainer)
+An iPhone app that explains confusing bills, medical letters and government letters in plain words, in the language you read best. The AI runs on the phone with Apple Intelligence, so letters stay private, and Swift code checks its work: every date, amount and phone number must appear in the original letter, or the app hides it. 44 tests.
+
+**Built with:** Swift, SwiftUI, Apple Foundation Models, Vision, VisionKit, Translation, SwiftData, Swift Testing
+
+</td></tr></table>
+
+<table><tr>
+<td width="170" valign="top"><a href="https://github.com/StaceyA132/segue-mood-music"><img src="https://raw.githubusercontent.com/StaceyA132/segue-mood-music/main/docs/screenshots/journey.png" width="170" alt="Segue screenshot"></a></td>
+<td valign="top">
+
+### [Segue](https://github.com/StaceyA132/segue-mood-music)
+An iPhone app that builds an 8-song playlist from how you feel to how you want to feel, moving there in small steps. On-device AI only reads the feeling, and tested Swift code picks from 164 real songs, so it never makes songs up. Each journey becomes a star in a night sky of your moods. 33 tests.
+
+**Built with:** Swift, SwiftUI, Apple Foundation Models, SwiftData, Swift Testing
+
+</td></tr></table>
+
+<table><tr>
+<td width="170" valign="top"><a href="https://github.com/StaceyA132/community-health-resource-finder"><img src="https://raw.githubusercontent.com/StaceyA132/community-health-resource-finder/main/docs/images/ios-search.png" width="170" alt="Community Health Resource Finder screenshot"></a></td>
+<td valign="top">
 
 ### [Community Health Resource Finder](https://github.com/StaceyA132/community-health-resource-finder)
-A Next.js web app and a SwiftUI iOS app that share one API to find clinics, food banks and shelters nationwide. It pulls live OpenStreetMap data with retries and caching, falls back to verified Supabase listings, and has an AI helper that turns plain requests into search filters while sending emergencies straight to 911 and 988. Covered by 23 tests.
+A Next.js web app and a SwiftUI iOS app on one shared API that find clinics, food banks and shelters nationwide. It pulls live OpenStreetMap data with retries and caching, falls back to verified Supabase listings, and has an AI helper that sends emergencies straight to 911 and 988. 23 tests.
 
-**Languages & tools:** React, Next.js, TypeScript, SwiftUI, OpenAI API, Supabase
+**Built with:** SwiftUI, Next.js, React, TypeScript, Supabase, OpenAI API
+
+</td></tr></table>
+
+<table><tr>
+<td width="300" valign="top"><a href="https://github.com/StaceyA132/transit-fare-api"><img src="https://raw.githubusercontent.com/StaceyA132/transit-fare-api/main/docs/screenshots/ticket-machine.png" width="300" alt="Transit Fare API screenshot"></a></td>
+<td valign="top">
 
 ### [Transit Fare API](https://github.com/StaceyA132/transit-fare-api)
-A fare and ticket sales system for a transit network. It sells rides and passes with student and reduced fares, issues and reloads fare cards, and handles refunds. All the fare rules live in Oracle PL/SQL, with triggers that log every sale, behind a Flask REST API and a plain JavaScript ticket machine page. It runs in Docker, deploys to AWS EC2, and has 71 tests running in GitHub Actions CI.
+A fare and ticket sales system with rides, passes, fare cards and refunds. The fare rules live in Oracle PL/SQL with audit triggers, behind a Flask REST API and a JavaScript ticket machine page. Runs in Docker, deploys to AWS EC2, with 71 tests in GitHub Actions CI.
 
-**Languages & tools:** Python, Flask, Oracle SQL & PL/SQL, JavaScript, Docker, Bash, PowerShell, AWS EC2, pytest, GitHub Actions
+**Built with:** Python, Flask, Oracle SQL & PL/SQL, JavaScript, Docker, AWS EC2, pytest
+
+</td></tr></table>
 
 ## 🗂️ More projects
 
 See everything I've built, grouped into **AI**, **Web apps**, **Systems & testing** and **iOS**, on my [portfolio](https://staceya132.github.io).
-
-## 💡 Problems that interest me
-
-- Making AI tools **trustworthy**: validating model output, handling failure cases, and protecting users
-- Using technology to **connect people with resources** they need
-- Building **well-tested backends** that hold up under real-world use
-
-## 🎯 Current goals
-
-- ✅ Build and publish a second AI project: done with [Shelf Life](https://github.com/StaceyA132/shelf-life-book-recommender)
-- Land a full-time developer role
-- Add each major project from my graduate program here, with clear documentation
 
 ---
 
